@@ -1,0 +1,55 @@
+# Node
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs
+*.log
+
+# Build
+build/
+dist/
+
+# VSCode
+.vscode/
+
+# OS
+Thumbs.db
+
+# Misc
+*.swp
+*.swo
+
+# Coverage
+coverage/
+
+# IDEs
+.idea/
+*.iml
+
+# Test
+*.test-results
+
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+
+# Others
+*.local
+*.cache
+*.pid
+*.seed
+*.tgz
+*.gz
+*.zip
+*.bak
+*.tmp
